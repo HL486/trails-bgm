@@ -1,0 +1,47 @@
+{
+  "owner": "HL486",
+  "repo": "trails-bgm",
+  "primary_host": "https://cdn.jsdelivr.net/gh",
+  "shard_enabled": true,
+  "max_shard_mb": 35.0,
+  "shards": {
+    "sky-1": {
+      "series": "sky",
+      "total_bytes": 34688399,
+      "track_count": 16,
+      "files": [
+        "sky/sky_rolent.mp3",
+        "sky/sky_bose.mp3",
+        "sky/sky_ruan.mp3",
+        "sky/sky_zeiss.mp3",
+        "sky/sky_grancel.mp3",
+        "sky/sky_castle.mp3",
+        "sky/sky_departure.mp3",
+        "sky/sky_walk.mp3",
+        "sky/sky_wind.mp3",
+        "sky/sky_cat.mp3",
+        "sky/sky_lively.mp3",
+        "sky/sky_moonlight.mp3",
+        "sky/sky_heart.mp3",
+        "sky/sky_confession.mp3",
+        "sky/sky_amber.mp3",
+        "sky/sky_green_passage.mp3"
+      ]
+    },
+    "sky-2": {
+      "series": "sky",
+      "total_bytes": 26462187,
+      "track_count": 8,
+      "files": [
+        "sky/sky_tower.mp3",
+        "sky/sky_ark.mp3",
+        "sky/sky_battle.mp3",
+        "sky/sky_recapture.mp3",
+        "sky/sky_silver_will.mp3",
+        "sky/sky_silver_will_sc.mp3",
+        "sky/sky_trails_sky.mp3",
+        "sky/sky_shine_eidos.mp3"
+      ]
+    }
+  }
+}
