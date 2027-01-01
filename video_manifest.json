@@ -1,0 +1,548 @@
+{
+  "owner": "HL486",
+  "repo": "trails-bgm",
+  "cdn_prefix": "https://cdn.jsdelivr.net/gh",
+  "video_count": 49,
+  "shard_count": 24,
+  "total_mb": 824.03,
+  "max_shard_mb": 38.5,
+  "urls": {
+    "pv_kuro2": "https://cdn.jsdelivr.net/gh/HL486/trails-bgm@ba6d566320a0296a89a27ddb7aeeeb9e0cbff8b0/pv_kuro2.mp4",
+    "pv_sky_2nd": "https://cdn.jsdelivr.net/gh/HL486/trails-bgm@ba6d566320a0296a89a27ddb7aeeeb9e0cbff8b0/pv_sky_2nd.mp4",
+    "op_cs4": "https://cdn.jsdelivr.net/gh/HL486/trails-bgm@6bc3db09b439ae27630775fba8c8ea070409fd78/op_cs4.mp4",
+    "op_sky_3rd": "https://cdn.jsdelivr.net/gh/HL486/trails-bgm@6bc3db09b439ae27630775fba8c8ea070409fd78/op_sky_3rd.mp4",
+    "pv_cs4": "https://cdn.jsdelivr.net/gh/HL486/trails-bgm@383fa7f51524ea9372a3b727bb50efc5fc792b07/pv_cs4.mp4",
+    "pv_kuro1": "https://cdn.jsdelivr.net/gh/HL486/trails-bgm@383fa7f51524ea9372a3b727bb50efc5fc792b07/pv_kuro1.mp4",
+    "op_cs2": "https://cdn.jsdelivr.net/gh/HL486/trails-bgm@d56c5ea046f59e929b63e37d2970c09093a6de02/op_cs2.mp4",
+    "op_kuro2": "https://cdn.jsdelivr.net/gh/HL486/trails-bgm@d56c5ea046f59e929b63e37d2970c09093a6de02/op_kuro2.mp4",
+    "ed_sky_3rd": "https://cdn.jsdelivr.net/gh/HL486/trails-bgm@cc0e81e3306df9df65a597fd148f052d3cba3dd3/ed_sky_3rd.mp4",
+    "pv_reverie": "https://cdn.jsdelivr.net/gh/HL486/trails-bgm@cc0e81e3306df9df65a597fd148f052d3cba3dd3/pv_reverie.mp4",
+    "ed_sky_2nd": "https://cdn.jsdelivr.net/gh/HL486/trails-bgm@23bb4c49af4d3e0c8032272c899e8e290436ad8a/ed_sky_2nd.mp4",
+    "op_sky_2nd": "https://cdn.jsdelivr.net/gh/HL486/trails-bgm@23bb4c49af4d3e0c8032272c899e8e290436ad8a/op_sky_2nd.mp4",
+    "ed_cs4": "https://cdn.jsdelivr.net/gh/HL486/trails-bgm@94d1650cd8436b545f37e9af99298a530410e5ec/ed_cs4.mp4",
+    "ed_sky_sc": "https://cdn.jsdelivr.net/gh/HL486/trails-bgm@94d1650cd8436b545f37e9af99298a530410e5ec/ed_sky_sc.mp4",
+    "ed_reverie": "https://cdn.jsdelivr.net/gh/HL486/trails-bgm@5842ea2558cf89b944837229966425fb1ea7ab16/ed_reverie.mp4",
+    "sp_trails15_broadcast": "https://cdn.jsdelivr.net/gh/HL486/trails-bgm@5842ea2558cf89b944837229966425fb1ea7ab16/sp_trails15_broadcast.mp4",
+    "op_kai": "https://cdn.jsdelivr.net/gh/HL486/trails-bgm@ef0a8b15f2e25ab8c61a3ed84d2b93f24d59d920/op_kai.mp4",
+    "op_reverie": "https://cdn.jsdelivr.net/gh/HL486/trails-bgm@ef0a8b15f2e25ab8c61a3ed84d2b93f24d59d920/op_reverie.mp4",
+    "ed_cs1": "https://cdn.jsdelivr.net/gh/HL486/trails-bgm@990c172e56513c88f4ce5649c8ab21e8577e1bf1/ed_cs1.mp4",
+    "pv_akatsuki": "https://cdn.jsdelivr.net/gh/HL486/trails-bgm@990c172e56513c88f4ce5649c8ab21e8577e1bf1/pv_akatsuki.mp4",
+    "ed_cs3": "https://cdn.jsdelivr.net/gh/HL486/trails-bgm@e527daf446a4af8788d9a66212a80757f4299ca7/ed_cs3.mp4",
+    "op_nw": "https://cdn.jsdelivr.net/gh/HL486/trails-bgm@e527daf446a4af8788d9a66212a80757f4299ca7/op_nw.mp4",
+    "pv_cs3": "https://cdn.jsdelivr.net/gh/HL486/trails-bgm@8e77dee8c3b897ad797311ead8ccf45be684996b/pv_cs3.mp4",
+    "pv_kai": "https://cdn.jsdelivr.net/gh/HL486/trails-bgm@8e77dee8c3b897ad797311ead8ccf45be684996b/pv_kai.mp4",
+    "ed_zero": "https://cdn.jsdelivr.net/gh/HL486/trails-bgm@b10c524e8d984911de15fa8c0bacf02fa86cc3ce/ed_zero.mp4",
+    "op_sky_fc": "https://cdn.jsdelivr.net/gh/HL486/trails-bgm@b10c524e8d984911de15fa8c0bacf02fa86cc3ce/op_sky_fc.mp4",
+    "op_akatsuki": "https://cdn.jsdelivr.net/gh/HL486/trails-bgm@495ffc53eaaf919d362dd762d1c19a51a23f06ba/op_akatsuki.mp4",
+    "op_kuro1": "https://cdn.jsdelivr.net/gh/HL486/trails-bgm@495ffc53eaaf919d362dd762d1c19a51a23f06ba/op_kuro1.mp4",
+    "op_sky_1st": "https://cdn.jsdelivr.net/gh/HL486/trails-bgm@3cbbd738e222b3f74793d9232c27ef784f0e492a/op_sky_1st.mp4",
+    "op_zero": "https://cdn.jsdelivr.net/gh/HL486/trails-bgm@3cbbd738e222b3f74793d9232c27ef784f0e492a/op_zero.mp4",
+    "ed_kuro2": "https://cdn.jsdelivr.net/gh/HL486/trails-bgm@e0b108a3d87503e2b78dd7d01db79c567564ca80/ed_kuro2.mp4",
+    "sp_trails20_memoir": "https://cdn.jsdelivr.net/gh/HL486/trails-bgm@e0b108a3d87503e2b78dd7d01db79c567564ca80/sp_trails20_memoir.mp4",
+    "ed_ao": "https://cdn.jsdelivr.net/gh/HL486/trails-bgm@f216d1aa15490d9788189391a6fcc85c45983e33/ed_ao.mp4",
+    "op_cs3": "https://cdn.jsdelivr.net/gh/HL486/trails-bgm@f216d1aa15490d9788189391a6fcc85c45983e33/op_cs3.mp4",
+    "ed_kuro1": "https://cdn.jsdelivr.net/gh/HL486/trails-bgm@2d85b9bb5e51d19fedef5c9855fe4914ee26d6a2/ed_kuro1.mp4",
+    "sp_cs4_preop": "https://cdn.jsdelivr.net/gh/HL486/trails-bgm@2d85b9bb5e51d19fedef5c9855fe4914ee26d6a2/sp_cs4_preop.mp4",
+    "op_cs1": "https://cdn.jsdelivr.net/gh/HL486/trails-bgm@b6633c740d96b444bf2af0d61aa9cf30b7a9f9ab/op_cs1.mp4",
+    "sp_jdk_live_zero": "https://cdn.jsdelivr.net/gh/HL486/trails-bgm@b6633c740d96b444bf2af0d61aa9cf30b7a9f9ab/sp_jdk_live_zero.mp4",
+    "op_ao": "https://cdn.jsdelivr.net/gh/HL486/trails-bgm@ea8bfb8ab11c71fabf8e36267c82bdfcc1eb8835/op_ao.mp4",
+    "op_sky_sc": "https://cdn.jsdelivr.net/gh/HL486/trails-bgm@ea8bfb8ab11c71fabf8e36267c82bdfcc1eb8835/op_sky_sc.mp4",
+    "ed_sky_1st": "https://cdn.jsdelivr.net/gh/HL486/trails-bgm@5db4b7e8560cbdec719e82d259441a442f4048cd/ed_sky_1st.mp4",
+    "sp_cs_making": "https://cdn.jsdelivr.net/gh/HL486/trails-bgm@5db4b7e8560cbdec719e82d259441a442f4048cd/sp_cs_making.mp4",
+    "sp_kondo_kai20th": "https://cdn.jsdelivr.net/gh/HL486/trails-bgm@5db4b7e8560cbdec719e82d259441a442f4048cd/sp_kondo_kai20th.mp4",
+    "ed_sky_fc": "https://cdn.jsdelivr.net/gh/HL486/trails-bgm@b790f4d56d81483cb9120228035d1474b05d1479/ed_sky_fc.mp4",
+    "pv_sky_1st": "https://cdn.jsdelivr.net/gh/HL486/trails-bgm@b790f4d56d81483cb9120228035d1474b05d1479/pv_sky_1st.mp4",
+    "ed_cs2": "https://cdn.jsdelivr.net/gh/HL486/trails-bgm@8596e5eae99340a494c8115745c522795d102323/ed_cs2.mp4",
+    "ed_nw": "https://cdn.jsdelivr.net/gh/HL486/trails-bgm@8596e5eae99340a494c8115745c522795d102323/ed_nw.mp4",
+    "sp_kondo_sky1st": "https://cdn.jsdelivr.net/gh/HL486/trails-bgm@8596e5eae99340a494c8115745c522795d102323/sp_kondo_sky1st.mp4",
+    "ed_kai": "https://cdn.jsdelivr.net/gh/HL486/trails-bgm@d3293c740fc3634be7f9e1d3cd6940a298ca430d/ed_kai.mp4"
+  },
+  "shards": {
+    "v01": {
+      "commit_sha": "ba6d566320a0296a89a27ddb7aeeeb9e0cbff8b0",
+      "total_bytes": 40102855,
+      "total_mb": 38.25,
+      "video_count": 2,
+      "videos": [
+        {
+          "id": "pv_kuro2",
+          "file": "pv_kuro2.mp4",
+          "bytes": 20364758,
+          "mb": 19.42
+        },
+        {
+          "id": "pv_sky_2nd",
+          "file": "pv_sky_2nd.mp4",
+          "bytes": 19738097,
+          "mb": 18.82
+        }
+      ]
+    },
+    "v02": {
+      "commit_sha": "6bc3db09b439ae27630775fba8c8ea070409fd78",
+      "total_bytes": 40324499,
+      "total_mb": 38.46,
+      "video_count": 2,
+      "videos": [
+        {
+          "id": "op_cs4",
+          "file": "op_cs4.mp4",
+          "bytes": 20176951,
+          "mb": 19.24
+        },
+        {
+          "id": "op_sky_3rd",
+          "file": "op_sky_3rd.mp4",
+          "bytes": 20147548,
+          "mb": 19.21
+        }
+      ]
+    },
+    "v03": {
+      "commit_sha": "383fa7f51524ea9372a3b727bb50efc5fc792b07",
+      "total_bytes": 40258846,
+      "total_mb": 38.39,
+      "video_count": 2,
+      "videos": [
+        {
+          "id": "pv_cs4",
+          "file": "pv_cs4.mp4",
+          "bytes": 20112900,
+          "mb": 19.18
+        },
+        {
+          "id": "pv_kuro1",
+          "file": "pv_kuro1.mp4",
+          "bytes": 20145946,
+          "mb": 19.21
+        }
+      ]
+    },
+    "v04": {
+      "commit_sha": "d56c5ea046f59e929b63e37d2970c09093a6de02",
+      "total_bytes": 40069828,
+      "total_mb": 38.21,
+      "video_count": 2,
+      "videos": [
+        {
+          "id": "op_cs2",
+          "file": "op_cs2.mp4",
+          "bytes": 20051811,
+          "mb": 19.12
+        },
+        {
+          "id": "op_kuro2",
+          "file": "op_kuro2.mp4",
+          "bytes": 20018017,
+          "mb": 19.09
+        }
+      ]
+    },
+    "v05": {
+      "commit_sha": "cc0e81e3306df9df65a597fd148f052d3cba3dd3",
+      "total_bytes": 39170948,
+      "total_mb": 37.36,
+      "video_count": 2,
+      "videos": [
+        {
+          "id": "ed_sky_3rd",
+          "file": "ed_sky_3rd.mp4",
+          "bytes": 19733677,
+          "mb": 18.82
+        },
+        {
+          "id": "pv_reverie",
+          "file": "pv_reverie.mp4",
+          "bytes": 19437271,
+          "mb": 18.54
+        }
+      ]
+    },
+    "v06": {
+      "commit_sha": "23bb4c49af4d3e0c8032272c899e8e290436ad8a",
+      "total_bytes": 38576688,
+      "total_mb": 36.79,
+      "video_count": 2,
+      "videos": [
+        {
+          "id": "ed_sky_2nd",
+          "file": "ed_sky_2nd.mp4",
+          "bytes": 19266371,
+          "mb": 18.37
+        },
+        {
+          "id": "op_sky_2nd",
+          "file": "op_sky_2nd.mp4",
+          "bytes": 19310317,
+          "mb": 18.42
+        }
+      ]
+    },
+    "v07": {
+      "commit_sha": "94d1650cd8436b545f37e9af99298a530410e5ec",
+      "total_bytes": 38295248,
+      "total_mb": 36.52,
+      "video_count": 2,
+      "videos": [
+        {
+          "id": "ed_cs4",
+          "file": "ed_cs4.mp4",
+          "bytes": 19113526,
+          "mb": 18.23
+        },
+        {
+          "id": "ed_sky_sc",
+          "file": "ed_sky_sc.mp4",
+          "bytes": 19181722,
+          "mb": 18.29
+        }
+      ]
+    },
+    "v08": {
+      "commit_sha": "5842ea2558cf89b944837229966425fb1ea7ab16",
+      "total_bytes": 37723694,
+      "total_mb": 35.98,
+      "video_count": 2,
+      "videos": [
+        {
+          "id": "ed_reverie",
+          "file": "ed_reverie.mp4",
+          "bytes": 18826688,
+          "mb": 17.95
+        },
+        {
+          "id": "sp_trails15_broadcast",
+          "file": "sp_trails15_broadcast.mp4",
+          "bytes": 18897006,
+          "mb": 18.02
+        }
+      ]
+    },
+    "v09": {
+      "commit_sha": "ef0a8b15f2e25ab8c61a3ed84d2b93f24d59d920",
+      "total_bytes": 37590514,
+      "total_mb": 35.85,
+      "video_count": 2,
+      "videos": [
+        {
+          "id": "op_kai",
+          "file": "op_kai.mp4",
+          "bytes": 18796797,
+          "mb": 17.93
+        },
+        {
+          "id": "op_reverie",
+          "file": "op_reverie.mp4",
+          "bytes": 18793717,
+          "mb": 17.92
+        }
+      ]
+    },
+    "v10": {
+      "commit_sha": "990c172e56513c88f4ce5649c8ab21e8577e1bf1",
+      "total_bytes": 37322375,
+      "total_mb": 35.59,
+      "video_count": 2,
+      "videos": [
+        {
+          "id": "ed_cs1",
+          "file": "ed_cs1.mp4",
+          "bytes": 18666294,
+          "mb": 17.8
+        },
+        {
+          "id": "pv_akatsuki",
+          "file": "pv_akatsuki.mp4",
+          "bytes": 18656081,
+          "mb": 17.79
+        }
+      ]
+    },
+    "v11": {
+      "commit_sha": "e527daf446a4af8788d9a66212a80757f4299ca7",
+      "total_bytes": 36516834,
+      "total_mb": 34.83,
+      "video_count": 2,
+      "videos": [
+        {
+          "id": "ed_cs3",
+          "file": "ed_cs3.mp4",
+          "bytes": 18239436,
+          "mb": 17.39
+        },
+        {
+          "id": "op_nw",
+          "file": "op_nw.mp4",
+          "bytes": 18277398,
+          "mb": 17.43
+        }
+      ]
+    },
+    "v12": {
+      "commit_sha": "8e77dee8c3b897ad797311ead8ccf45be684996b",
+      "total_bytes": 36470028,
+      "total_mb": 34.78,
+      "video_count": 2,
+      "videos": [
+        {
+          "id": "pv_cs3",
+          "file": "pv_cs3.mp4",
+          "bytes": 18238645,
+          "mb": 17.39
+        },
+        {
+          "id": "pv_kai",
+          "file": "pv_kai.mp4",
+          "bytes": 18231383,
+          "mb": 17.39
+        }
+      ]
+    },
+    "v13": {
+      "commit_sha": "b10c524e8d984911de15fa8c0bacf02fa86cc3ce",
+      "total_bytes": 36178937,
+      "total_mb": 34.5,
+      "video_count": 2,
+      "videos": [
+        {
+          "id": "ed_zero",
+          "file": "ed_zero.mp4",
+          "bytes": 18036670,
+          "mb": 17.2
+        },
+        {
+          "id": "op_sky_fc",
+          "file": "op_sky_fc.mp4",
+          "bytes": 18142267,
+          "mb": 17.3
+        }
+      ]
+    },
+    "v14": {
+      "commit_sha": "495ffc53eaaf919d362dd762d1c19a51a23f06ba",
+      "total_bytes": 35998405,
+      "total_mb": 34.33,
+      "video_count": 2,
+      "videos": [
+        {
+          "id": "op_akatsuki",
+          "file": "op_akatsuki.mp4",
+          "bytes": 18029601,
+          "mb": 17.19
+        },
+        {
+          "id": "op_kuro1",
+          "file": "op_kuro1.mp4",
+          "bytes": 17968804,
+          "mb": 17.14
+        }
+      ]
+    },
+    "v15": {
+      "commit_sha": "3cbbd738e222b3f74793d9232c27ef784f0e492a",
+      "total_bytes": 35752829,
+      "total_mb": 34.1,
+      "video_count": 2,
+      "videos": [
+        {
+          "id": "op_sky_1st",
+          "file": "op_sky_1st.mp4",
+          "bytes": 17832824,
+          "mb": 17.01
+        },
+        {
+          "id": "op_zero",
+          "file": "op_zero.mp4",
+          "bytes": 17920005,
+          "mb": 17.09
+        }
+      ]
+    },
+    "v16": {
+      "commit_sha": "e0b108a3d87503e2b78dd7d01db79c567564ca80",
+      "total_bytes": 35600180,
+      "total_mb": 33.95,
+      "video_count": 2,
+      "videos": [
+        {
+          "id": "ed_kuro2",
+          "file": "ed_kuro2.mp4",
+          "bytes": 17772590,
+          "mb": 16.95
+        },
+        {
+          "id": "sp_trails20_memoir",
+          "file": "sp_trails20_memoir.mp4",
+          "bytes": 17827590,
+          "mb": 17.0
+        }
+      ]
+    },
+    "v17": {
+      "commit_sha": "f216d1aa15490d9788189391a6fcc85c45983e33",
+      "total_bytes": 34790650,
+      "total_mb": 33.18,
+      "video_count": 2,
+      "videos": [
+        {
+          "id": "ed_ao",
+          "file": "ed_ao.mp4",
+          "bytes": 17511448,
+          "mb": 16.7
+        },
+        {
+          "id": "op_cs3",
+          "file": "op_cs3.mp4",
+          "bytes": 17279202,
+          "mb": 16.48
+        }
+      ]
+    },
+    "v18": {
+      "commit_sha": "2d85b9bb5e51d19fedef5c9855fe4914ee26d6a2",
+      "total_bytes": 34453069,
+      "total_mb": 32.86,
+      "video_count": 2,
+      "videos": [
+        {
+          "id": "ed_kuro1",
+          "file": "ed_kuro1.mp4",
+          "bytes": 17242217,
+          "mb": 16.44
+        },
+        {
+          "id": "sp_cs4_preop",
+          "file": "sp_cs4_preop.mp4",
+          "bytes": 17210852,
+          "mb": 16.41
+        }
+      ]
+    },
+    "v19": {
+      "commit_sha": "b6633c740d96b444bf2af0d61aa9cf30b7a9f9ab",
+      "total_bytes": 34136173,
+      "total_mb": 32.55,
+      "video_count": 2,
+      "videos": [
+        {
+          "id": "op_cs1",
+          "file": "op_cs1.mp4",
+          "bytes": 17133682,
+          "mb": 16.34
+        },
+        {
+          "id": "sp_jdk_live_zero",
+          "file": "sp_jdk_live_zero.mp4",
+          "bytes": 17002491,
+          "mb": 16.21
+        }
+      ]
+    },
+    "v20": {
+      "commit_sha": "ea8bfb8ab11c71fabf8e36267c82bdfcc1eb8835",
+      "total_bytes": 33209070,
+      "total_mb": 31.67,
+      "video_count": 2,
+      "videos": [
+        {
+          "id": "op_ao",
+          "file": "op_ao.mp4",
+          "bytes": 16312667,
+          "mb": 15.56
+        },
+        {
+          "id": "op_sky_sc",
+          "file": "op_sky_sc.mp4",
+          "bytes": 16896403,
+          "mb": 16.11
+        }
+      ]
+    },
+    "v21": {
+      "commit_sha": "5db4b7e8560cbdec719e82d259441a442f4048cd",
+      "total_bytes": 39897022,
+      "total_mb": 38.05,
+      "video_count": 3,
+      "videos": [
+        {
+          "id": "ed_sky_1st",
+          "file": "ed_sky_1st.mp4",
+          "bytes": 15931442,
+          "mb": 15.19
+        },
+        {
+          "id": "sp_cs_making",
+          "file": "sp_cs_making.mp4",
+          "bytes": 15568933,
+          "mb": 14.85
+        },
+        {
+          "id": "sp_kondo_kai20th",
+          "file": "sp_kondo_kai20th.mp4",
+          "bytes": 8396647,
+          "mb": 8.01
+        }
+      ]
+    },
+    "v22": {
+      "commit_sha": "b790f4d56d81483cb9120228035d1474b05d1479",
+      "total_bytes": 29359548,
+      "total_mb": 28.0,
+      "video_count": 2,
+      "videos": [
+        {
+          "id": "ed_sky_fc",
+          "file": "ed_sky_fc.mp4",
+          "bytes": 14237382,
+          "mb": 13.58
+        },
+        {
+          "id": "pv_sky_1st",
+          "file": "pv_sky_1st.mp4",
+          "bytes": 15122166,
+          "mb": 14.42
+        }
+      ]
+    },
+    "v23": {
+      "commit_sha": "8596e5eae99340a494c8115745c522795d102323",
+      "total_bytes": 38933695,
+      "total_mb": 37.13,
+      "video_count": 3,
+      "videos": [
+        {
+          "id": "ed_cs2",
+          "file": "ed_cs2.mp4",
+          "bytes": 13742767,
+          "mb": 13.11
+        },
+        {
+          "id": "ed_nw",
+          "file": "ed_nw.mp4",
+          "bytes": 14107550,
+          "mb": 13.45
+        },
+        {
+          "id": "sp_kondo_sky1st",
+          "file": "sp_kondo_sky1st.mp4",
+          "bytes": 11083378,
+          "mb": 10.57
+        }
+      ]
+    },
+    "v24": {
+      "commit_sha": "d3293c740fc3634be7f9e1d3cd6940a298ca430d",
+      "total_bytes": 13324729,
+      "total_mb": 12.71,
+      "video_count": 1,
+      "videos": [
+        {
+          "id": "ed_kai",
+          "file": "ed_kai.mp4",
+          "bytes": 13324729,
+          "mb": 12.71
+        }
+      ]
+    }
+  }
+}
